@@ -1,0 +1,26 @@
+{
+  "name": "14-user-task",
+  "version": "1.0.0",
+  "description": "Учебный проект по теме «Модульность»: три ES-модуля, связанных\r явными зависимостями. Класс `Task` хранит сообщение и выводит его\r методом `run()`, класс `User` получает задачу через конструктор\r и запускает её методом `do()`, а точка входа `index.js` собирает\r всё вместе.",
+  "main": "index.js",
+  "scripts": {
+    "build": "rollup -c",
+    "start": "live-server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mihail5719/14-user-task.git"
+  },
+  "keywords": [],
+  "author": "Mikhail Berdyugin",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Mihail5719/14-user-task/issues"
+  },
+  "homepage": "https://github.com/Mihail5719/14-user-task#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "rollup": "^5.2.1"
+  }
+}
