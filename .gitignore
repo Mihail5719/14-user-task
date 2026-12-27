@@ -3,3 +3,5 @@ backup/
 
 # Игнорируем файл с личными комментариями
 COMMENTS.md
+node_modules/
+dist/
